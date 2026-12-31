@@ -19,7 +19,7 @@ Pages가 배포된 뒤 표시되는 HTTPS 주소를 태블릿에서 열고, Andr
 iPad Safari는 공유 → 홈 화면에 추가를 선택하세요.
 
 ## 그림 추가
-`lessons.js`의 lesson()을 확장합니다. 각 줄은 `안내 문구|SVG path|선 유형(선택: soft 또는 dot)` 형식이며
+`lessons.js`의 defineLesson()을 확장합니다. 각 줄은 `안내 문구|SVG path|선 유형(선택: soft 또는 dot)` 형식이며
 320×320 좌표계를 쓰는 연속 경로를 한 개씩 정의합니다. 그림 경로는 모두 자체 설계했습니다.
 `app.js`는 경로 길이로 선과 연필 끝의 이동을 계산합니다.
 
