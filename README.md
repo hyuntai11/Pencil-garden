@@ -13,8 +13,8 @@
 `http://localhost:8000`에서 엽니다. index.html을 브라우저로 직접 열어도 학습 기능은 사용할 수 있습니다 (PWA는 HTTPS/localhost 필요).
 
 ## GitHub Pages 배포
-저장소의 Settings → Pages → Build and deployment → Source에서 **GitHub Actions**를 선택합니다.
-포함된 Deploy workflow가 main 브랜치에서 자동 실행됩니다. 처음 설정한 경우 Actions 탭에서 Deploy Pencil Garden 워크플로를 수동 실행할 수 있습니다.
+저장소의 Settings → Pages → Build and deployment → Source에서 **Deploy from a branch**를 선택한 다음 `main` / `/ (root)`를 선택하고 Save합니다.
+별도로 GitHub Actions 방식을 이용할 경우에는 Source를 GitHub Actions로 지정하고 Actions 탭의 Deploy Pencil Garden 워크플로를 수동 실행할 수 있습니다.
 Pages가 배포된 뒤 표시되는 HTTPS 주소를 태블릿에서 열고, Android Chrome은 메뉴 → 앱 설치/홈 화면에 추가,
 iPad Safari는 공유 → 홈 화면에 추가를 선택하세요.
 
